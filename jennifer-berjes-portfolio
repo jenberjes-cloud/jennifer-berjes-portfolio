@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jennifer Berjes | Data Entry Specialist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            background: #f4f6f9;
+            color: #333;
+        }
+        header {
+            background: #1f2937;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+        header p {
+            margin-top: 10px;
+            font-weight: 300;
+        }
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            color: #111827;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #1f2937;
+            color: white;
+            margin-top: 40px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        .btn:hover {
+            background: #1e40af;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Jennifer Berjes</h1>
+    <p>Data Entry & Data Integrity Specialist | Night Shift | WFH Ready</p>
+    <a href="mailto:jenberjes@gmail.com" class="btn">Contact Me</a>
+</header>
+
+<section>
+    <h2>Professional Summary</h2>
+    <div class="card">
+        <p>Detail-oriented Data Entry Specialist with 5+ years of experience handling high-volume, accuracy-driven data processing. Skilled in structured data validation, metadata tagging, document formatting, and system migration support. Maintains 98–100% accuracy while processing 1,000+ records daily.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Core Skills</h2>
+    <div class="card">
+        <ul>
+            <li>High-Volume Data Entry (1,000+ records/day)</li>
+            <li>60–75 WPM Typing Speed | 98–100% Accuracy</li>
+            <li>Data Validation & Quality Control</li>
+            <li>Microsoft Excel (Pivot Tables, VLOOKUP, Data Cleaning)</li>
+            <li>Adobe PDF & Document Formatting</li>
+            <li>SharePoint & CRM Systems</li>
+            <li>System Migration & Integration Support</li>
+            <li>Night Shift Remote Operations</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Professional Experience</h2>
+    <div class="card">
+        <h3>Data Entry Specialist – My Freight AU (WFH)</h3>
+        <p>Aug 2023 – Aug 2025</p>
+        <ul>
+            <li>Processed 1,000+ records daily with strong accuracy focus</li>
+            <li>Validated structured data before system migration</li>
+            <li>Maintained data integrity during integration projects</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Data Processor / Admin Support – Business Staff Inc</h3>
+        <p>July 2016 – Aug 2019</p>
+        <ul>
+            <li>Encoded and updated structured client data</li>
+            <li>Processed PDF documents into digital formats</li>
+            <li>Generated Excel reports for tracking progress</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Data Entry VA – Uniquest Fortune Enterprise Inc (WFH)</h3>
+        <p>Aug 2021 – Aug 2022</p>
+        <ul>
+            <li>High-volume data entry and validation</li>
+            <li>Maintained confidentiality of sensitive data</li>
+            <li>Ensured compliance with quality standards</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Education & Certifications</h2>
+    <div class="card">
+        <p><strong>BS in Computer Science</strong> – AMA University (2007–2011)</p>
+        <ul>
+            <li>AI & AWS Training (2025)</li>
+            <li>Data Analytics 101 – Bayan Academy (2024)</li>
+            <li>Python Course – Coursera (2026)</li>
+        </ul>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Jennifer Berjes | Data Entry Specialist</p>
+</footer>
+
+</body>
+</html>
